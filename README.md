@@ -8,73 +8,162 @@ Una experiencia inolvidable
 <title>Kevin Tour Solution | Excursiones Punta Cana</title>
 
 <style>
-body{margin:0;font-family:Arial;background:#f4f9ff;color:#333}
-header{background:linear-gradient(135deg,#00c6ff,#0072ff);color:#fff;text-align:center;padding:60px 20px}
-header h1{font-size:2.8em;margin:0}
-header p{font-size:1.2em}
+:root{
+  --azul:#0b5ed7;
+  --gris:#f4f6f9;
+  --oscuro:#1f2937;
+  --verde:#25d366;
+}
 
-section{max-width:1200px;margin:auto;padding:50px 20px}
-h2{text-align:center;color:#0072ff;margin-bottom:20px}
-h3{text-align:center;margin-top:40px}
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background:var(--gris);
+  color:var(--oscuro);
+}
+
+header{
+  background:#ffffff;
+  border-bottom:1px solid #e5e7eb;
+  padding:30px 20px;
+  text-align:center;
+}
+
+header h1{
+  margin:0;
+  font-size:2.2em;
+  letter-spacing:1px;
+}
+
+header p{
+  margin:8px 0 0;
+  color:#555;
+}
+
+.hero{
+  background:linear-gradient(120deg,#0b5ed7,#1d4ed8);
+  color:#fff;
+  text-align:center;
+  padding:60px 20px;
+}
+
+.hero p{
+  max-width:800px;
+  margin:auto;
+  font-size:1.1em;
+}
 
 .btn{
-display:inline-block;
-margin:10px;
-padding:14px 25px;
-border-radius:30px;
-text-decoration:none;
-font-weight:bold;
-color:#fff;
-background:#25d366
+  display:inline-block;
+  margin:15px 8px 0;
+  padding:14px 26px;
+  border-radius:6px;
+  text-decoration:none;
+  font-weight:600;
 }
-.pay{background:#0072ff}
+
+.btn-whatsapp{background:var(--verde);color:#fff}
+.btn-pay{background:#ffffff;color:#0b5ed7}
+
+section{
+  max-width:1200px;
+  margin:auto;
+  padding:60px 20px;
+}
+
+h2{
+  text-align:center;
+  margin-bottom:10px;
+}
+
+.subtitle{
+  text-align:center;
+  color:#666;
+  margin-bottom:40px;
+}
 
 .excursion{
-background:#fff;
-border-radius:20px;
-padding:30px;
-margin-bottom:60px;
-box-shadow:0 5px 15px rgba(0,0,0,.1)
+  background:#fff;
+  border-radius:8px;
+  margin-bottom:50px;
+  overflow:hidden;
+  box-shadow:0 6px 18px rgba(0,0,0,.06);
+}
+
+.excursion-header{
+  padding:25px;
+  border-bottom:1px solid #e5e7eb;
+}
+
+.excursion-header h3{
+  margin:0;
+}
+
+.excursion-header p{
+  margin:8px 0 0;
+  color:#555;
+}
+
+.excursion-content{
+  padding:25px;
+}
+
+.badge{
+  display:inline-block;
+  background:#e0ecff;
+  color:#0b5ed7;
+  padding:6px 12px;
+  border-radius:4px;
+  font-size:.9em;
+  margin-bottom:15px;
 }
 
 .gallery, .videos{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:15px;
-margin-top:20px
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:12px;
+  margin-top:20px;
 }
 
-.gallery img{
-width:100%;
-height:160px;
-object-fit:cover;
-border-radius:12px
+.placeholder{
+  background:#e5e7eb;
+  border:2px dashed #cbd5e1;
+  height:150px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#64748b;
+  font-size:.9em;
+  border-radius:6px;
 }
 
-iframe{
-width:100%;
-height:220px;
-border-radius:12px
+.actions{
+  text-align:center;
+  margin-top:30px;
 }
 
 footer{
-background:#0072ff;
-color:#fff;
-text-align:center;
-padding:30px
+  background:#111827;
+  color:#d1d5db;
+  text-align:center;
+  padding:30px 20px;
 }
 
-.whatsapp{
-position:fixed;
-bottom:20px;
-right:20px;
-background:#25d366;
-color:#fff;
-padding:15px 18px;
-border-radius:50%;
-font-size:22px;
-text-decoration:none;
-box-shadow:0 4px 10px rgba(0,0,0,.3)
+footer p{margin:6px 0}
+
+.whatsapp-float{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  background:var(--verde);
+  color:#fff;
+  padding:16px;
+  border-radius:50%;
+  text-decoration:none;
+  font-size:20px;
+  box-shadow:0 6px 16px rgba(0,0,0,.3);
 }
 </style>
 </head>
@@ -82,102 +171,75 @@ box-shadow:0 4px 10px rgba(0,0,0,.3)
 <body>
 
 <header>
-<h1>Kevin Tour Solution</h1>
-<p>Excursiones en Bávaro – Punta Cana</p>
-<p>🚐 Transporte incluido en TODAS las excursiones</p>
-<p>💳 Pago con tarjeta | 📲 Atención por WhatsApp</p>
-<a class="btn" href="https://wa.me/18091234567">Hablar por WhatsApp</a>
+  <h1>Kevin Tour Solution</h1>
+  <p>Excursiones y experiencias en Bávaro – Punta Cana</p>
 </header>
 
+<div class="hero">
+  <p>
+    Operador local especializado en excursiones en Punta Cana.  
+    Todas nuestras experiencias incluyen <b>transporte desde y hacia tu hotel</b>,  
+    atención personalizada y soporte directo por WhatsApp.
+  </p>
+
+  <a class="btn btn-whatsapp" href="https://wa.me/18091234567">Atención por WhatsApp</a>
+  <a class="btn btn-pay" href="#">Pago con tarjeta</a>
+</div>
+
 <section>
-<h2>🌴 Catálogo Completo de Excursiones</h2>
+  <h2>Catálogo de Excursiones</h2>
+  <p class="subtitle">Selecciona tu experiencia y contáctanos para disponibilidad</p>
 
-<!-- ISLA SAONA -->
-<div class="excursion">
-<h3>🏝️ Isla Saona</h3>
-<p style="text-align:center">
-Catamarán + Piscina Natural + Almuerzo<br>
-🚐 Transporte incluido desde tu hotel<br>
-💵 <b>USD 80 por persona</b>
-</p>
+  <!-- ISLA SAONA -->
+  <div class="excursion">
+    <div class="excursion-header">
+      <h3>Isla Saona</h3>
+      <p>Excursión de día completo en catamarán</p>
+    </div>
 
-<div class="gallery">
-<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
-<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
-<img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5">
-<img src="https://images.unsplash.com/photo-1493558103817-58b2924bce98">
-<img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21">
-<img src="https://images.unsplash.com/photo-1470770903676-69b98201ea1c">
-<img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff">
-<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
-<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
-<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
-</div>
+    <div class="excursion-content">
+      <span class="badge">🚐 Transporte incluido</span>
+      <p>
+        Salida desde tu hotel en Bávaro o Punta Cana.  
+        Incluye catamarán, piscina natural, almuerzo y tiempo libre en la isla.
+      </p>
 
-<div class="videos">
-<iframe src="https://www.youtube.com/embed/Scxs7L0vhZ4"></iframe>
-<iframe src="https://www.youtube.com/embed/DYJZK8pJZ4U"></iframe>
-<iframe src="https://www.youtube.com/embed/LXb3EKWsInQ"></iframe>
-<iframe src="https://www.youtube.com/embed/aqz-KE-bpKQ"></iframe>
-<iframe src="https://www.youtube.com/embed/9No-FiEInLA"></iframe>
-</div>
+      <b>Galería de fotos</b>
+      <div class="gallery">
+        <div class="placeholder">Foto real de Isla Saona</div>
+        <div class="placeholder">Foto real de catamarán</div>
+        <div class="placeholder">Foto real de piscina natural</div>
+        <div class="placeholder">Foto real de playa</div>
+        <div class="placeholder">Foto real de grupo</div>
+      </div>
 
-<div style="text-align:center">
-<a class="btn" href="https://wa.me/18091234567">📲 Información</a>
-<a class="btn pay" href="PEGA_AQUI_TU_LINK_STRIPE">💳 Pagar con tarjeta</a>
-</div>
-</div>
+      <b style="display:block;margin-top:20px">Videos reales</b>
+      <div class="videos">
+        <div class="placeholder">Video real grabado por la empresa</div>
+        <div class="placeholder">Video real de la excursión</div>
+      </div>
 
-<!-- BUGGIES -->
-<div class="excursion">
-<h3>🏎️ Buggies / ATV</h3>
-<p style="text-align:center">
-Aventura, cuevas y playa<br>
-🚐 Transporte incluido<br>
-💵 <b>USD 65 por persona</b>
-</p>
+      <div class="actions">
+        <p><b>Precio:</b> USD 80 por persona</p>
+        <a class="btn btn-whatsapp" href="https://wa.me/18091234567">Solicitar información</a>
+        <a class="btn btn-pay" href="#">Pagar con tarjeta</a>
+      </div>
+    </div>
+  </div>
 
-<div class="gallery">
-<img src="https://images.unsplash.com/photo-1605530658610-86b8f3f77f3f">
-<img src="https://images.unsplash.com/photo-1610918072912-fc2f6e6f3c94">
-<img src="https://images.unsplash.com/photo-1601924638867-3ec1c8a88a4a">
-<img src="https://images.unsplash.com/photo-1593642532973-d31b6557fa68">
-<img src="https://images.unsplash.com/photo-1582719478185-2f5f6fda1c8b">
-<img src="https://images.unsplash.com/photo-1605530658610-86b8f3f77f3f">
-<img src="https://images.unsplash.com/photo-1610918072912-fc2f6e6f3c94">
-<img src="https://images.unsplash.com/photo-1601924638867-3ec1c8a88a4a">
-<img src="https://images.unsplash.com/photo-1593642532973-d31b6557fa68">
-<img src="https://images.unsplash.com/photo-1582719478185-2f5f6fda1c8b">
-</div>
-
-<div class="videos">
-<iframe src="https://www.youtube.com/embed/Scxs7L0vhZ4"></iframe>
-<iframe src="https://www.youtube.com/embed/DYJZK8pJZ4U"></iframe>
-<iframe src="https://www.youtube.com/embed/LXb3EKWsInQ"></iframe>
-<iframe src="https://www.youtube.com/embed/aqz-KE-bpKQ"></iframe>
-<iframe src="https://www.youtube.com/embed/9No-FiEInLA"></iframe>
-</div>
-
-<div style="text-align:center">
-<a class="btn" href="https://wa.me/18091234567">📲 Información</a>
-<a class="btn pay" href="PEGA_AQUI_TU_LINK_STRIPE">💳 Pagar con tarjeta</a>
-</div>
-</div>
-
-<!-- AGREGA MÁS EXCURSIONES COPIANDO ESTE BLOQUE -->
-<!-- Catalina, Coco Bongo, Dolphin, Safari, Monkeyland, Zipline, etc -->
+  <!-- DUPLICAR BLOQUE PARA OTRAS EXCURSIONES -->
+  <!-- Buggies, Catalina, Dolphin, Coco Bongo, Safari, Monkeyland, Zipline, etc -->
 
 </section>
 
 <footer>
-<p>Kevin Tour Solution</p>
-<p>📍 Bávaro – Punta Cana, República Dominicana</p>
-<p>🚐 Transporte incluido en todas las excursiones</p>
-<p>📲 Atención inmediata por WhatsApp</p>
-<p>© 2026</p>
+  <p>Kevin Tour Solution</p>
+  <p>Bávaro – Punta Cana, República Dominicana</p>
+  <p>Transporte incluido en todas las excursiones</p>
+  <p>© 2026</p>
 </footer>
 
-<a class="whatsapp" href="https://wa.me/18091234567">💬</a>
+<a class="whatsapp-float" href="https://wa.me/18091234567">💬</a>
 
 </body>
 </html>
